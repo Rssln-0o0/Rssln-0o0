@@ -16,7 +16,7 @@ Student at **[ESPRIT]([www.esprit.tn](https://www.esprit.tn/))**
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=c,html,css,js,php,cpp,qt,java,py,vscode,linux,mint,ubuntu,arch,arduino,bash,blender,ts,react,nextjs,supabase,webstorm,rust," />
+    <img src="https://skillicons.dev/icons?i=c,ai,html,css,js,php,cpp,qt,java,py,vscode,sublime,linux,mint,ubuntu,arch,arduino,bash,blender,ts,react,nextjs,supabase,cloudflare,webstorm,rust,git,github,md" />
   </a>
 </p>
 
