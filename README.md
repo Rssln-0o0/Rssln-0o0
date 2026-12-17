@@ -2,7 +2,7 @@
   <img src="assets/images/2.png" width="150%" alt="LE RSSLN SHOULD BE HERE !">
 </p>
 
-Student at **[ESPRIT]([www.esprit.tn](https://www.esprit.tn/))**
+Currently studying in **[ESPRIT]([www.esprit.tn](https://www.esprit.tn/])**
 
 ## What I'm working on
 
